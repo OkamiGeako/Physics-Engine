@@ -57,5 +57,5 @@ cmake --build --preset release
 - `CMakePresets.json`: debug and release presets
 
 ## License
-
-
+MIT
+Credit Appreciated.
