@@ -1,4 +1,5 @@
 # Physics
+
 A C++17 physics and Raylib 3D visualization demo. It creates two physics bodies, applies gravity and ground collision, resolves sphere collisions, and renders the bodies in a 3D scene.
 
 ## Features
@@ -57,5 +58,5 @@ cmake --build --preset release
 - `CMakePresets.json`: debug and release presets
 
 ## License
-MIT
-Credit Appreciated.
+
+No license has been specified for this repository. Add a license if you intend to permit others to reuse or distribute the project.

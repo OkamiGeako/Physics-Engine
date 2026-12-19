@@ -1,0 +1,14 @@
+[
+{
+  "directory": "/home/noctyrix/Projects/C++_Stuff/Physics/build/debug",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/MyRaylibProject.dir/src/main.cpp.o -c /home/noctyrix/Projects/C++_Stuff/Physics/src/main.cpp",
+  "file": "/home/noctyrix/Projects/C++_Stuff/Physics/src/main.cpp",
+  "output": "CMakeFiles/MyRaylibProject.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/noctyrix/Projects/C++_Stuff/Physics/build/debug",
+  "command": "/usr/bin/c++   -g -std=gnu++17 -o CMakeFiles/MyRaylibProject.dir/src/physics.cpp.o -c /home/noctyrix/Projects/C++_Stuff/Physics/src/physics.cpp",
+  "file": "/home/noctyrix/Projects/C++_Stuff/Physics/src/physics.cpp",
+  "output": "CMakeFiles/MyRaylibProject.dir/src/physics.cpp.o"
+}
+]

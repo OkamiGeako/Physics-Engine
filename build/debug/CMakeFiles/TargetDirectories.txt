@@ -1,0 +1,3 @@
+/home/noctyrix/Projects/C++_Stuff/Physics/build/debug/CMakeFiles/MyRaylibProject.dir
+/home/noctyrix/Projects/C++_Stuff/Physics/build/debug/CMakeFiles/edit_cache.dir
+/home/noctyrix/Projects/C++_Stuff/Physics/build/debug/CMakeFiles/rebuild_cache.dir
